@@ -1,0 +1,174 @@
+
+// Pagination Resets  
+.ccm-page {
+    .ccm-pagination-wrapper {
+        .ccm-pagination-wrapper {
+            border-top: 1px solid @borders-and-lines-color;
+        }
+        text-align: center;
+        ul {
+            li {
+                display: inline-block;
+                vertical-align: middle;
+                padding: 0;
+                margin: 0;
+                &:before {display: none}
+                a {
+                    display: inline-block;
+                    width: 100%;
+                }
+            }
+        }
+        .pagination {display: block}
+        .pagination > li {display: inline-block}
+        .pagination>li>a, 
+        .pagination>li>span {
+            border: 0;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            color: @body-color;
+        }
+        // Hover
+        .pagination > li > a:focus, 
+        .pagination > li > a:hover, 
+        .pagination > li > span:focus, 
+        .pagination > li > span:hover {
+            background: none;
+            color: @primary-color
+        }
+        // Current
+        .pagination > .active > a, 
+        .pagination > .active > a:focus, 
+        .pagination > .active > a:hover, 
+        .pagination > .active > span, 
+        .pagination > .active > span:focus, 
+        .pagination > .active > span:hover {
+            background: none;
+            color: @body-color
+        }
+    }
+}
+
+// Arrows - Remove Text and default arrow and add new arrow symbol:  
+.ccm-page .ccm-pagination-wrapper {
+    .prev, .next {
+        span, a {
+            overflow: hidden;
+            text-indent: -9999px;
+            line-height: 34px;
+            height: 34px;
+            padding: 0;
+            position: relative;
+            &:before {
+                display: block;
+                font-family: "FontAwesome";
+                content: "";
+                float: left;
+                height: 38px;
+                line-height: 38px;
+                text-indent: 0;
+                font-size: 100%;
+            }
+        }
+    }
+    
+    .prev {
+        span, a {
+            &:before {
+                content: "\f104";
+            }
+        }
+    }
+    .next {
+        span, a {
+            &:before {
+                content: "\f105";
+            }
+        }
+    }
+}
+
+// Buttons
+.ccm-page .ccm-pagination-wrapper {
+    .pagination > .page-item {
+        margin: 0 5px;  
+        &.disabled {
+            .opacity(.5)
+        }
+    }
+    .pagination > .page-item > a, 
+    .pagination > .page-item > a:focus, 
+    .pagination > .page-item > a:hover, 
+    .pagination > .page-item > span, 
+    .pagination > .page-itempage-item > span:focus, 
+    .pagination > .active > span:hover {
+        vertical-align: middle;
+        height: 38px;
+        line-height: 38px;
+        padding: 0 15px;
+        text-align: center;
+        background: @light-grey;
+        .border-radius(6px)
+    }
+}
+
+// Current
+.ccm-page .ccm-pagination-wrapper {
+    .pagination > .active > a, 
+    .pagination > .active > a:focus, 
+    .pagination > .active > a:hover, 
+    .pagination > .active > span, 
+    .pagination > .active > span:focus, 
+    .pagination > .active > span:hover {
+        background: @primary-color;
+        color: #fff
+    }
+}
+
+
+// Mobile Only
+@media only screen and (max-width: 480px) { 
+    
+    // Hide Numbers
+    .ccm-page .ccm-pagination-wrapper {
+        .pagination > .page-item {
+            display: none;
+            &.prev,
+            &.next {
+                display: inline-block;
+            }
+        }
+    }
+    
+}
+
+
+
+
+
+// Mobile Landscape (From 480px) 
+@media only screen and (min-width: 480px) { 
+    
+}
+
+
+//  Small devices (tablets, 768px and up) 
+@media only screen and (min-width: 768px) { 
+    
+}
+
+
+//  Medium devices (desktops, 992px and up)
+@media only screen and (min-width: 992px) { 
+
+    
+}
+
+
+//  Large devices (large desktops, 1200px and up)
+@media only screen and (min-width: 1200px) { 
+
+    
+}
+

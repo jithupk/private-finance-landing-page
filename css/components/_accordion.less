@@ -1,0 +1,58 @@
+// _accordion.less - placeholder
+// https://css-tricks.com/snippets/jquery/simple-jquery-accordion/
+
+.accordion {
+  margin: 0;
+
+  h2,
+  h3 {
+    margin-bottom: 15px;
+  }
+  dt {
+    padding: 15px;
+    border: 1px solid black;
+    border-bottom: 0;
+    a {
+      display: block;
+      color: @body-color;
+      font-weight: bold;
+    }
+  }
+
+  // Heading
+  dt {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    line-height: 1.3;
+    border-top: 1px solid @light-grey;
+
+    &:active,
+    &.active,
+    &.active:hover {
+    }
+    a {
+      display: block;
+      position: relative;
+      padding: 15px 0;
+      border: 0;
+      i {
+        position: absolute;
+        right: 0;
+        top: 17px;
+      }
+    }
+    &:hover {
+      a {
+        color: lighten(@body-color, 30%);
+      }
+    }
+  }
+
+  // Panel
+  dd {
+    border: 0;
+    font-size: 100%;
+    padding: 0 0 15px 0;
+  }
+}

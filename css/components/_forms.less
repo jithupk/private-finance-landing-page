@@ -1,0 +1,522 @@
+.ccm-page .ccm-block-type-form {
+  &.loading {
+	 min-height: 300px; background: url('../images/loader.gif') 50% 50% no-repeat; background-size: 50px 50px;
+	 form {display: none}
+  }
+}
+.ccm-page .ccm-block-edit-inline-active form {background: none!important}
+
+// Forms - General
+.ccm-page .col-12.col-md-5{
+  .form-wrp{
+    margin: 0 0 0 auto;
+    @media (min-width: 768px) and (max-width: 991px){
+          padding:25px;
+    }
+    h1,h2{
+      @media (min-width: 768px) and (max-width: 991px){
+        font-size: 26px !important;
+      }
+      span{
+        @media (min-width: 768px) and (max-width: 991px){
+          font-size: 12px !important;
+        }
+      }
+    }
+    p{
+      @media (min-width: 768px) and (max-width: 991px){
+        font-size: 12px !important;
+      }
+    }
+  }
+}
+.ccm-page .form-wrp{
+      background: rgb(113, 113, 113) !important;
+      padding: 45px 50px;
+      .border-radius(12px);
+      max-width: 424px;
+      @media (max-width: 767px){
+        max-width: 380px;
+        margin: 0 auto;
+        padding: 30px;
+        .border-radius(6px);
+      }
+      @media (min-width: 768px) and (max-width: 1199px){
+        padding: 30px;
+      }
+      @media (min-width: 992px) and (max-width: 1199px){
+      max-width: 380px;
+      }
+      textarea{
+        min-height: 113px !important;
+        @media (min-width: 768px) and (max-width: 1199px){
+          min-height: 95px !important;
+        }
+        @media (max-width: 767px){
+          min-height: 95px !important;
+        }
+      }
+      h1,h2{
+        color: #fff !important;
+        font-size: 34px !important;
+        font-weight: 600 !important;
+        @media (min-width: 768px) and (max-width: 1199px){
+        font-size: 30px !important;
+        }
+        @media (max-width: 767px){
+          font-size: 26px !important;
+        }
+        span{
+          display: block;
+          color: #72FF6A !important;
+          font-size: 14px !important;
+          font-weight: 600 !important;
+        }
+      }
+      p{
+        text-transform: uppercase;
+        color: #fff !important;
+        font-weight: 600 !important;
+        @media (min-width: 768px) and (max-width: 1199px){
+        font-size: 15px !important;
+        }
+        @media (max-width: 767px){
+        font-size: 14px !important;
+        }
+        &.p-tel{
+        margin: 19px 0 3px;
+        @media (min-width: 768px) and (max-width: 1199px){
+        margin: 0 0 3px;
+        }
+        @media (max-width: 767px){
+        margin: 0 0 3px;
+        }
+        }
+        &:not(.p-tel){
+          font-size: 18px;
+          @media (min-width: 768px) and (max-width: 1199px){
+          font-size: 15px !important;
+          }
+          @media (max-width: 767px){
+          font-size: 14px !important;
+          }
+        }
+        i.fa.fa-phone{
+          background-image: url('../images/ico-phone.svg');
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: auto 14px;
+          width: 24px;
+          height: 14px;
+          display: inline-block;
+          vertical-align: middle;
+          margin-right: 8px;
+          transform: translateY(-2px);
+          &::before{
+            display: none;
+          }
+        }
+        a{
+          text-decoration: none !important;
+          font-weight: 600 !important;
+          margin-left: 4px;
+        }
+      }
+}
+.ccm-page form:not(#ccm-block-form) {
+    padding: 0 !important;
+    .border-radius(0);
+    //background: @background;
+    overflow: hidden;
+    .form-group:not(.captcha) {margin-bottom: 10px; overflow: hidden}
+    .form-control {height: auto}
+    .group-page-name {display: none!important}
+
+    .field-radios label,
+    .field-fileupload label,
+    .field-checkboxlist label,
+    .form-check label {
+        display: block!important;
+        &.control-label {
+            margin: 15px 0 0 0;
+        }
+    }
+    .field-fileupload label {
+        display: inline-block!important;
+    }
+}
+
+
+
+// Forms - Fields
+.ccm-page form:not(#ccm-block-form) {
+
+        .form-group {
+            &.inline {
+                display: inline-block;
+                vertical-align: middle
+            }
+
+			&.captcha {
+				margin: 0!important;
+			}
+        }
+
+        // Resets do not edit
+	.form-control:not([type="submit"]):not([type="radio"]):not([type="checkbox"]):not([type="file"]) {
+            .border-radius(0); .box-sizing(border-box); .box-shadow(none);
+            &:focus {
+                outline: none; .box-shadow(none)
+            }
+        }
+
+        // Labels
+        .mb-3 {
+            position: relative;
+            label.form-label,
+            .text-muted.small {
+                pointer-events: none;
+                .transition(.2s)
+            }
+            &:not(.radios):not(.checkbox) label.form-label {
+                position: absolute;
+                top: 10px;
+                left: 15px;
+                z-index: 8;
+				font-weight: 400;
+
+                .text-muted.small {
+                    position: absolute;
+                }
+            }
+
+            &:not(.radios):not(.checkbox)  .text-muted.small {
+                position: absolute;
+            }
+
+			&.radios,
+            &.checkbox {
+                padding: 1rem 0;
+
+                &:first-child {
+                    padding-top: 0
+                }
+
+                > label {
+                    line-height: 1.3;
+                    margin-top: -3px;
+                    font-weight: 600
+                }
+            }
+
+            &.form-select-options {
+                > label {
+                    display: none
+                }
+            }
+
+            // Required label
+            .text-muted.small {
+                right: 15px;
+                top: 14px;
+                font-size: 70%;
+            }
+            &.active {
+                label, .text-muted.small {
+                    .opacity(0);
+                }
+            }
+        }
+
+        .mb-3.form-select-options > label,
+        .mb-3.checkbox > label,
+        legend {
+            position: relative;
+            left: 0;
+            top: 0;
+            .opacity(1)!important
+        }
+
+	// Form fields except submit, radio, checkbox, files
+	.form-select,
+	.form-control:not([type="submit"]):not([type="radio"]):not([type="checkbox"]):not([type="file"]) {
+            font-size: 100%;
+            padding: 0 15px;
+            height: 42px;
+            line-height: 42px;
+			font-weight: 400;
+			.border-radius(6px);
+            .placeholder(#fff);
+            text-transform: uppercase;
+            border: 0;
+            @media (min-width: 768px) and (max-width: 991px){
+            font-size: 14px;
+            }
+            @media (max-width: 767px){
+            font-size: 14px;
+            }
+            &:focus,
+            &:focus-visible {
+                background: none;
+                border-color: @body-color;
+                .placeholder(#eee);
+            }
+            // IE8 / 9
+            &.placeholder {color: #eee}
+	}
+
+	// Placeholder
+        ::placeholder {
+            font-style: normal
+        }
+
+
+	// Files
+	.file-input label.form-label,
+	.field-fileupload label.control-label {
+            position: relative;
+            top: initial;
+            left: initial;
+            display: inline-block;
+            cursor: pointer;
+            background: @body-button-color;
+            color: @body-button-text-color;
+            line-height: 45px;
+            padding: 0 25px;
+            margin: 0 0 15px 0;
+            pointer-events: none
+	}
+	input[type="file"],
+	.form-control[type="file"] {
+            .opacity(0);
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 48px;
+            z-index: 9
+	}
+
+
+	// Textarea
+	textarea.form-control:not([type="submit"]):not([type="radio"]):not([type="checkbox"]):not([type="file"]) {
+            height: auto;
+            line-height: 1.4;
+            padding-top: 15px;
+        }
+
+
+	// Select
+	select.form-select,
+	select.form-control:not([type="submit"]):not([type="radio"]):not([type="checkbox"]) {
+            -webkit-appearance: none;
+             -moz-appearance: none;
+             appearance: none;
+            background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='%23aaaaaa'><polygon points='0,0 20,0 10,10'/></svg>") no-repeat #fff!important;
+            background-size: 15px !important;
+            background-position: calc(98%) 66% !important;
+            background-repeat: no-repeat;
+        }
+
+
+	// Checkboxes
+	.form-check {
+          -webkit-touch-callout: none; /* iOS Safari */
+            -webkit-user-select: none; /* Safari */
+             -khtml-user-select: none; /* Konqueror HTML */
+               -moz-user-select: none; /* Firefox */
+                -ms-user-select: none; /* Internet Explorer/Edge */
+                    user-select: none;
+            position: relative;
+            padding-left: 5px;
+            position: relative;
+            z-index: 1;
+            &.inline {
+                display: inline-block;
+                margin-right: 30px
+            }
+            input {visibility:hidden}
+            &:before {
+                content: "";
+                font-family: "FontAwesome";
+                color: @body-color;
+                display: inline-block;
+                text-align: center;
+                width: 20px;
+                height: 20px;
+                line-height: 20px;
+                .border-radius(3px);
+                background: #fff;
+                border: 1px solid #ccc;
+                position: absolute;
+                left: 0;
+                top: -1px;
+                font-size: 15px;
+                position: absolute;
+                z-index: 1;
+            }
+
+            &.focus {
+                &:before {
+                    background: #eee
+                }
+            }
+            &.active {
+               &:before {
+                  content: "\f00c";
+                  background: @primary-color;
+                  border-color: @primary-color!important;
+                  color: #fff;
+               }
+            }
+            label {
+                position: relative;
+                z-index: 2;
+                padding-left: 24px;
+            }
+        }
+
+
+
+
+
+        // Radio Fields
+        .radios,
+        .radio {
+            cursor: pointer;
+            > label {
+                display: block;
+            }
+            .text-muted.small {
+                margin: 7.5px 0 0 0;
+                float: right;
+            }
+
+            // Shipping methods:
+            label {
+                &:before {
+                    content: ""!important;
+                    background: none!important;
+                    .border-radius(50%);
+                }
+                &:after {
+                    content: ""!important;
+                    display: inline-block;
+                    .border-radius(50%);
+                    width: 10px;
+                    height: 10px;
+                    position: absolute;
+                    left: 5px;
+                    top: 4px;
+                }
+            }
+
+            &.active {
+                label {
+                    &:after {
+                        background: @primary-color
+                    }
+                }
+            }
+        }
+
+
+        // Focus State
+        input.form-control:not([type="submit"]):not([type="radio"]):not([type="checkbox"]),
+        textarea.form-control,
+        select.form-select,
+        select.form-control:not([type="submit"]):not([type="radio"]):not([type="checkbox"]) {
+            &:focus {
+                .box-shadow(inset 0 0 0 .25rem rgba(49,132,253,.5))!important;
+            }
+        }
+        .checkbox .form-check.focus:before {
+            .box-shadow(inset 0 0 0 .25rem rgba(49,132,253,.5))!important
+        }
+
+        .form-check, .radio {line-height: 1.2}
+
+	// Submit Button
+	.form-actions {
+            padding: 10px 0 15px 0;
+	}
+
+	// Google Recaptcha
+	.g-recaptcha {
+            padding: 10px 0;
+            overflow: hidden;
+            clear: both;
+            text-align: right;
+            > div {float: left}
+	}
+}
+
+form#ccm-block-form {background: none}
+
+// Invisible RECAPTCHA
+.grecaptcha-badge {
+    display: none!important;
+    &.active {
+        visibility: visible!important;
+        display: block!important
+    }
+}
+
+
+// Contact Form
+#contact-us .ccm-page form,
+#contact .ccm-page form,
+#get-in-touch .ccm-page form {
+
+   .field-checkboxlist {
+      padding-top: 10px;
+      .form-check {
+         display: inline-block;
+         padding-right: 20px;
+
+      }
+   }
+
+}
+
+
+// Page not found Search
+#page_not_found .ccm-page {
+    .content form:not(#ccm-block-form)  {
+        input {
+			display: block;
+			float: left;
+			height: 40px;
+			padding: 0 13px;
+			vertical-align: middle
+        }
+        input[type="text"] {
+
+        }
+        input[type="submit"] {
+			background: #000;
+			color: #fff;
+			.border-radius(0);
+        }
+    }
+}
+
+
+
+
+@media screen and (max-width: 575px){
+    // Fit Google Recaptcha to small mobiles:
+    .captcha {width: 200%}
+    .captcha, .g-recaptcha {.transform(scale(0.85)); transform-origin:0 0; -webkit-transform-origin:0 0;}
+}
+
+
+// Mobile Only
+@media only screen and (max-width: 480px) {
+    // Login form
+    .ccm-page form:not(#ccm-block-form).concrete-login-form {
+        padding: 0;
+        .btn.btn-secondary {
+            display: none
+        }
+    }
+}

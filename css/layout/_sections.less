@@ -1,0 +1,104 @@
+.wrapper {
+    .home-banner {
+        .hero-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+
+            .hero-card {
+                position: relative;
+                // aspect-ratio: 1;
+            }
+
+            .hero-img-fill {
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+
+            .hero-stat {
+                .count{
+                    font-size: 40px;
+                    font-weight: 600;
+                    position: absolute;
+                    top: 20px;
+                    right: 20px;
+                    z-index: 1;
+                }
+                .txt{
+                    font-size: 24px;
+                    font-weight: 600;
+                    position: absolute;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    left: 30px;
+                    z-index: 1;
+                    margin: 0;
+                }
+                .icon-globe{
+                    position: absolute;
+                    bottom: 20px;
+                    right: 20px;
+                    z-index: 1;
+                    width: 80px;
+                    height: 80px;
+                }
+                .img-bg {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+            .hero-users{
+                .icon-glitter{
+                    position: absolute;
+                    top: 20px;
+                    left: 20px;
+                    z-index: 1;
+                    width: 50px;
+                    height: 50px;
+                    &.i-2{
+                        left: 80px;
+                    }
+                }
+                .img-bg{
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+                .hero-avatars{
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    img+img{
+                        margin-left: -10px;
+                    }
+                    img, .arrow{
+                        width: 50px;
+                        height: 50px;
+                        border-radius: 50%;
+                    }
+                    .arrow{
+                        background: @primary-color;
+                        margin-left: -10px;
+                        z-index: 1;
+                    }
+                }
+            }
+            .hero-solid{
+                background: @primary-color;
+            }
+        }
+    }
+}

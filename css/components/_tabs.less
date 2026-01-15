@@ -1,0 +1,106 @@
+
+.ccm-page a.msm-tabs-pull {
+    display: block;
+    background: #464748;
+    color: #fff!important;
+    padding: 10px 15px;
+    text-decoration: none!important;
+    &:after {
+        content: "\f107";
+        font-family: "FontAwesome";
+        display: block;
+        float: right;
+        text-align: center;
+        width: 15px;
+        height: 15px;
+        line-height: 15px;
+        margin: 5px 0 0 0;
+        font-size: 110%
+    }
+    
+    &.active {
+        &:after {
+            .transform(rotate(180deg));
+        }
+    }
+}
+
+
+
+.ccm-page .msm-tabs {
+    margin: 30px 0;
+    ul, li, div {
+        background: none;
+        border: 0;
+        font-size: 100%;
+        margin: 0;
+        outline: 0;
+        padding: 0;
+        vertical-align: baseline;
+    }
+    li {
+        display: list-item;
+        text-align: -webkit-match-parent;
+    }
+    .tabs-nav {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        text-align: center;
+        border-bottom: 1px solid #ccc
+    }
+    .tabs-nav li {
+        display: inline-block;
+        &:before {
+            display: none
+        }
+        
+        a {
+            background: #727477;
+            color: #fff;
+            display: block;
+            height: 46px;
+            line-height: 46px;
+            text-align: center;
+            width: 140px;
+            font-weight: bold;
+        }
+        
+        &.tab-active a {
+            color: #fff;
+            background: #464748;
+            border-bottom-color: transparent;
+            cursor: default;
+        }
+    }
+    .tabs-stage {
+        clear: both;
+        margin-bottom: 20px;
+        position: relative;
+        top: -1px;
+        text-align: left;
+        p {
+            margin: 0;
+            padding: 20px;
+            text-align: left;
+        }
+    }
+
+    // Mobile Tabs
+    .tabs-nav.mobile {
+        background: #727477;
+        display: none;
+        li {
+            display: block;
+            margin: 0;
+            a {
+                padding: 10px 15px;
+                text-align: left;
+                height: auto;
+                line-height: 1.3;
+                width: auto;
+            }
+        }
+    }
+}

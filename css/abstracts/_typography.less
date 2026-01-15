@@ -1,0 +1,322 @@
+/*     Typography
+***********************************************************************************************************************************/
+body {
+  font-size: 16px;
+  .wrapper {
+    line-height: 1.5;
+  } /* Base font */
+}
+
+// Reset
+.btn-default.active,
+.btn-default.focus,
+.btn-default:active,
+.btn-default:focus,
+.btn-default:hover,
+.open > .dropdown-toggle.btn-default {
+  background: none;
+  border: 0;
+  .box-shadow(none);
+  .border-radius(0);
+}
+
+.wrapper {
+  // Heading Elements -------------------------------------------------------------------------------------------------------------------------------------------
+  h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+    display: block;
+    line-height: 1.2;
+    margin: 26px 0 0 0; // Top margin needs to match .box padding
+    + .row {
+      margin-top: 26px;
+    }
+
+    @media @sm {
+      margin: 30px 0 0 0;
+      + .row {
+        margin-top: 30px;
+      }
+    }
+    @media @lg {
+      margin: 34px 0 0 0;
+      + .row {
+        margin-top: 34px;
+      }
+    }
+    @media @xl {
+      margin: 39px 0 0 0;
+      + .row {
+        margin-top: 39px;
+      }
+    }
+    @media @2xl {
+      margin: 45px 0 0 0;
+      + .row {
+        margin-top: 45px;
+      }
+    }
+    @media @3xl {
+      margin: 50px 0 0 0;
+      + .row {
+        margin-top: 50px;
+      }
+    }
+
+    strong,
+    b {
+      font-weight: 800;
+    }
+
+    &:last-child {
+      margin-bottom: 30px;
+    }
+
+    span {
+      display: block;
+    }
+    &.lower {
+      text-transform: none;
+    }
+
+    // Prevent runt (orphan) word
+    nobr {
+      white-space: nowrap;
+    }
+  }
+
+  h1, .h1 {
+    font-size: 26px;
+    @media @sm {
+      font-size: 30px;
+      letter-spacing: 0.3px;
+    }
+    @media @lg {
+      font-size: 34px;
+      letter-spacing: 0.3px;
+    }
+    @media @xl {
+      font-size: 39px;
+      letter-spacing: 0.4px;
+    }
+    @media @2xl {
+      font-size: 44px;
+      letter-spacing: 0.5px;
+    }
+    @media @3xl {
+      font-size: 60px;
+      letter-spacing: 0.5px;
+    }
+  }
+  h2, .h2 {
+    font-size: 24px;
+    @media @sm {
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+    @media @lg {
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+    @media @xl {
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+    @media @2xl {
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+    @media @3xl {
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+  }
+  h3, .h3 {
+    font-size: 20px;
+    @media @sm {
+      font-size: 26px;
+    }
+    @media @lg {
+      font-size: 26px;
+    }
+    @media @xl {
+      font-size: 26px;
+    }
+    @media @2xl {
+      font-size: 26px;
+    }
+    @media @3xl {
+      font-size: 26px;
+    }
+  }
+  h4, .h4 {
+    font-size: 18px;
+    @media @sm {
+      font-size: 19.5px;
+    }
+    @media @lg {
+      font-size: 20px;
+    }
+    @media @xl {
+      font-size: 20px;
+    }
+    @media @2xl {
+      font-size: 20px;
+    }
+    @media @3xl {
+      font-size: 20px;
+    }
+  }
+  h5, .h5, h6, .h6 {
+    // Same size as body
+    font-size: 16px;
+  }
+
+  // Body Elements -------------------------------------------------------------------------------------------------------------------------------------------
+  p, ul, ol, table, iframe, .p, .accordion {
+    margin: 15px 0;
+    padding: 0;
+    @media @sm {
+      margin: 17.5px 0;
+    }
+    @media @md {
+      margin: 20px 0;
+    }
+    @media @lg {
+      margin: 22.5px 0;
+    }
+    @media @xl {
+      margin: 25px 0;
+    }
+    @media @3xl {
+      margin: 30px 0;
+    }
+  }
+
+  b,strong {
+    font-weight: 700;
+  }
+
+  picture, .vimeoVidWrap, .youtubeBlock {
+    display: block;
+    overflow: hidden;
+    margin: 20px 0;
+    @media @sm {
+      margin: 22.5px 0;
+    }
+    @media @md {
+      margin: 25px 0;
+    }
+    @media @lg {
+      margin: 27.5px 0;
+    }
+    @media @xl {
+      margin: 30px 0;
+    }
+    @media @3xl {
+      margin: 35px 0;
+    }
+  }
+
+  .vimeoVidWrap {
+    iframe {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+    }
+  }
+
+  h1, .h1, h2, .h2, h3, .h3, h4, .h4,h5, .h5, p, ul, ol {
+    &:first-child {
+      margin-top: -3px;
+    }
+  }
+
+  table, iframe, picture, .vimeoVidWrap, .youtubeBlock {
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  p, .p, ul, ol, table, iframe, picture, .vimeoVidWrap, .youtubeBlock {
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  // List Elements --------------------------------------------------------------------------------------------------------------------------------------------
+  main ul li {
+    margin: 0 0 0 15px;
+    padding: 5px 0 5px 15px;
+    list-style: none outside;
+    position: relative;
+    &:before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      background: @body-list-bullet-color;
+      position: absolute;
+      left: 0px;
+      top: 15.5px;
+      .border-radius(50%);
+    }
+  }
+
+  main ol li {
+    margin: 0 0 0 30px;
+    padding: 5px 0;
+  }
+
+  // Link Elements --------------------------------------------------------------------------------------------------------------------------------------------
+  a {
+    color: @body-link-color;
+    outline: none;
+    text-decoration: none;
+    .transition(0.2s);
+    &:hover {
+      color: @body-link-hover-color;
+    }
+  }
+
+  p {
+    a {
+      text-decoration: underline;
+    }
+
+    &.tel,
+    &.email,
+    &.address {
+      a {
+        color: @body-color;
+        text-decoration: none;
+      }
+    }
+  }
+
+  // Misc. ----------------------------------------------------------------------------------------------------------------------------------------------------
+  table {
+    max-width: 100% !important;
+    p {
+      margin: 0;
+    }
+    tr td {
+      padding: 4px;
+    }
+  }
+
+  small,
+  .small {
+    font-size: 85%;
+  }
+
+  .large {
+    font-size: 120%;
+  }
+
+  pre {
+    font-size: 85%;
+    padding: 15px;
+    background: @very-light-grey;
+    border: 1px solid @light-grey;
+    .border-radius(6px);
+  }
+}

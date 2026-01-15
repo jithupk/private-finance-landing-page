@@ -1,0 +1,64 @@
+
+// Social Media
+.ccm-page {
+    .ccm-block-social-links {
+        margin: 0;
+        padding: 0;
+        li {
+            display: inline-block;
+            list-style: none outside;
+            padding: 0;
+            margin: 0 2px;
+			&:before {
+                display: none
+            }
+            a {
+                display: block;
+                width: 34px;
+                height: 34px;
+                line-height: 34px;
+                color: #fff;
+                font-size: 100%;
+                text-align: center;
+                background: #58C852;
+                .border-radius(20px);
+                &:hover {
+                    color: #fff;
+                    background: lighten(#58C852, 10%);
+                }
+                &.fb {text-indent: 3px}
+                &.tw {font-size: 31px}
+                &.pn {}
+
+
+
+            }
+        }
+    }
+}
+
+// Icon Changes
+.ccm-page {
+    .fa-facebook:before {
+       content: "\f39e";
+    }
+    .fa-linkedin:before {
+        content: "\f0e1";
+    }
+    .fa-twitter:before {
+        display: block;
+        content: "";
+        background: url('../images/ico-x.svg') 50% 50% no-repeat;
+        background-size: 15px 14px;
+        width: 15px;
+        height: 14px;
+    }
+
+    a[aria-label="X"] {
+        svg {
+            width: 14.5px;
+            height: 13.5px;
+            margin-top: -3px;
+        }
+    }
+}

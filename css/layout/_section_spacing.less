@@ -1,0 +1,148 @@
+.ccm-page {
+  main section.first {
+    // Slider and banners
+    margin: 0;
+  }
+
+  section {
+    margin: 60px 0;
+    &.half {
+      margin: 30px 0;
+    }
+    &.full-height {
+      height: 100%;
+      .row,
+      .col {
+        height: 100%;
+      }
+    }
+    // For sections with background colour, use this class:
+    &.background {
+      background: @background;
+      color: @background-body-color;
+      margin: 0;
+      padding: 60px 0;
+      &.half {
+        padding: 30px 0;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 480px) {
+}
+
+@media only screen and (max-width: 768px) {
+  .ccm-page {
+    section {
+      // overflow: hidden; // Prevent a horizontal scrollbar on iPhone
+    }
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .ccm-page {
+    section {
+      overflow: initial;
+      margin: 70px 0;
+      &.half {
+        margin: 35px 0;
+      }
+
+      &.background {
+        padding: 70px 0;
+        &.half {
+          padding: 35px 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  .ccm-page {
+    section {
+      margin: 80px 0;
+      &.half {
+        margin: 40px 0;
+      }
+      &.background {
+        padding: 80px 0;
+        &.half {
+          padding: 40px 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .ccm-page {
+    section {
+      margin: 90px 0;
+      &.half {
+        margin: 45px 0;
+      }
+      &.background {
+        padding: 90px 0;
+        &.half {
+          padding: 45px 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1400px) {
+  .ccm-page {
+    section {
+      margin: 100px 0;
+      &.half {
+        margin: 50px 0;
+      }
+      &.background {
+        padding: 100px 0;
+        &.half {
+          padding: 50px 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  .ccm-page {
+    section {
+      margin: 110px 0;
+      &.half {
+        margin: 57px 0;
+      }
+      &.background {
+        padding: 115px 0;
+        &.half {
+          padding: 57px 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1800px) {
+  .ccm-page {
+    section {
+      margin: 110px 0;
+      &.half {
+        margin: 65px 0;
+      }
+      &.background {
+        padding: 130px 0;
+        &.half {
+          padding: 65px 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 2000px) {
+}

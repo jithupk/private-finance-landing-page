@@ -1,0 +1,166 @@
+/*
+Style for the MSM_MODAL block
+Modal Size: 860 x 620
+*/
+
+body, .ccm-page {
+    &.overflow-hidden {
+        overflow: hidden
+    }
+}
+
+
+// Modal
+.msm-modal {
+    background: #fff;
+    .border-radius(8px);
+    position: fixed;
+    z-index: -9999;
+    left: 50%;
+    top: -999%;
+    .transition(ease-out .75s);
+    .opacity(0);
+    .transform(translateX(-50%));
+    background-size: cover;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    color: @body-color;
+    width: 90%;
+    max-width: 608px;
+    height: 0;
+    &.active {
+        z-index: 999;
+        .opacity(1);
+        top: 17%;
+    }
+    h1, h2, h3, h4,
+    .h1, .h2, .h3, .h4 {
+        margin-top: 0;
+    }
+    p, ul, ol {
+        color: #8c8c8c;
+        font-size: 110%;
+        line-height: 1.4
+    }
+    
+    a.close {
+        float: none!important;
+        .opacity(1)!important;
+        display: block;
+        width: 42px;
+        height: 42px;
+        background: url('../images/ico-close.svg') 100% 50% no-repeat;
+        background-size: 20px 20px;
+        position: absolute;
+        right: 0;
+        top: -52px;
+    }
+}
+
+
+// Overlay
+.msm-modal-overlay {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background: #000;
+    .opacity(0);
+    .transition(.6s);
+    z-index: -1;
+    height: 0;
+    &.active {
+	height: auto;
+        z-index: 998;
+         .opacity(.95);
+    }
+}
+
+
+
+// UK Table Sports
+.msm-modal {
+    height: 450px;
+     .h1, .h2, .h3, .h4,
+    p.h3 {
+        color: @body-color;
+    }
+    form:not(#ccm-block-form) {
+        padding: 0!important;
+        background: none
+    }   
+    .grecaptcha-badge.active {
+        visibility: hidden !important;
+        display: none !important;
+    }
+    
+}
+
+
+
+@media only screen and (max-width: 480px) { 
+    // Modal
+    .msm-modal {
+        padding: 22px!important
+    }
+}
+
+
+@media only screen and (min-width: 480px) { 
+    
+    // Modal
+    .msm-modal {
+    }
+    
+    // Overlay
+    .msm-modal-overlay {
+        &.active {
+            z-index: 998;
+             .opacity(.7);
+        }
+    }
+}
+
+
+@media only screen and (min-width: 768px) { 
+    
+    // Modal
+    .msm-modal {
+        width: 80%;   
+        height: 500px;
+    }
+    
+}
+
+
+
+@media only screen and (min-width: 1200px) { 
+    
+    // Modal
+    .msm-modal {
+        height: 570px;
+    }
+    
+}
+
+
+@media only screen and (min-width: 1400px) { 
+    
+    // Modal
+    .msm-modal {
+        height: 590px;
+    }
+    
+}
+
+
+
+@media only screen and (min-width: 1600px) { 
+    
+    // Modal
+    .msm-modal {
+        height: 610px;
+    }
+    
+}

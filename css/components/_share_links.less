@@ -1,0 +1,54 @@
+
+
+.ccm-page .ccm-block-share-this-page {  
+    
+    &:before {
+        content: "Share";
+        display: inline-block;
+        margin: 0 10px 0 0
+    }
+    
+    ul {
+        display: inline-block;
+        li {
+            display: inline-block;
+            margin: 0 2px;
+            padding: 0;
+            &:before {
+                display: none
+            }
+            
+            a {
+                display: block;
+                width: 34px;
+                height: 34px;
+                line-height: 34px;
+                color: #fff;
+                font-size: 100%;
+                text-align: center;
+                background: #000;
+                .border-radius(50%);
+                
+                &:hover {
+                    background: lighten(@primary-color, 10%)
+                }
+                
+                // Specific Icons
+                .fa-linkedin:before {
+                    content: "\f0e1";
+                }
+                
+            }
+        }
+    }
+}
+
+
+
+// Change Icons Globally
+.ccm-page .fa-facebook:before {
+    content: "\f39e";
+}
+.ccm-page .fa-linkedin:before {
+    content: "\f0e1";
+}

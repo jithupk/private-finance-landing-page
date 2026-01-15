@@ -1,0 +1,148 @@
+.wrapper .btn {
+  // Reset bootstrap
+  border: 0;
+  padding: 0;
+  background: none;
+  font-size: unset;
+  overflow: hidden;
+
+  a {
+    border: 0;
+    padding: 0;
+    background: none;
+    padding: 0;
+  }
+}
+
+// Buttons
+body .wrapper {
+
+  .cookie-disclosure .buttons-container .btn,
+  .sr-buttons-standard .sr-product-buttons .sr-product-buttons-actions .sr-product-button,
+  .sr-modal-details .sr-add-to-cart,
+  .sr-view-cart.sr-button,
+  button.btn,
+  input.btn,
+  a.btn,
+  a .btn,
+  .btn a,
+  form input[type="submit"] {}
+}
+
+.wrapper {
+
+  .cookie-disclosure .buttons-container .btn,
+  .sr-buttons-standard .sr-product-buttons .sr-product-buttons-actions .sr-product-button,
+  .sr-modal-details .sr-add-to-cart,
+  .sr-view-cart.sr-button,
+  button.btn,
+  input.btn,
+  a.btn,
+  a .btn,
+  .btn a {
+    display: inline-block;
+    vertical-align: middle;
+    border: 0px solid @body-color;
+    text-decoration: none !important;
+    font-size: 100%;
+    padding: 7.5px 0;
+    width: 160px;
+    .transition(0.2s);
+    .box-sizing(border-box);
+
+    &.sm {
+      padding: 3px 0;
+      width: 120px;
+    }
+
+    &.btn-secondary {
+      border: 1px solid @body-color !important;
+      color: @body-color !important;
+      background: none !important;
+    }
+
+    &.store-btn-previous-pane,
+    &.back {
+      &:before {
+        content: "";
+        display: inline-block;
+        width: 15px;
+        height: 15px;
+        vertical-align: middle;
+        margin: -3px 7.5px 0 -10px;
+      }
+    }
+
+    &:hover {
+      color: #000;
+      background-color: @body-button-hover-color;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    @media only screen and (min-width: 768px) {
+      padding: 10px 0;
+      width: 200px;
+
+      &.sm {
+        padding: 5px 0;
+        width: 160px;
+      }
+    }
+
+    @media only screen and (min-width: 1200px) {
+      padding: 15px 0;
+
+      &.sm {
+        padding: 7.5px 0;
+      }
+    }
+  }
+}
+
+
+.wrapper {
+  .btn {
+    display: inline-block;
+    vertical-align: middle;
+    padding: 7.5px 15px;
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 500;
+    // border-radius: @border-radius;
+    border: 1px solid transparent;
+    cursor: pointer;
+    user-select: none;
+    text-align: center;
+    white-space: nowrap;
+    .transition(.2s ease);
+    .box-sizing(border-box);
+
+    &.sm {}
+
+    &.btn-primary {
+      background-color: @primary-color;
+      color: #fff;
+
+    }
+
+    &.btn-secondary {
+      background-color: transparent;
+      color: #000;
+      border: 1px solid #000;
+
+      &:hover {
+        background-color: #000;
+        color: #fff;
+      }
+    }
+
+    &:hover {}
+
+    &:focus {
+      outline: none;
+    }
+  }
+}

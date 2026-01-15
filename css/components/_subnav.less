@@ -1,0 +1,23 @@
+
+.ccm-page ul.nav.sub-nav {
+    li {
+        margin: 0;
+        padding: 0;
+        &:before {
+            display: none
+        }
+        
+        a {
+            display: block;
+            padding: 10px 0;
+            line-height: 1.3
+        }
+        
+        // Current
+        &.nav-path-selected {
+            a {
+                color: @body-color
+            }
+        }
+    }
+}

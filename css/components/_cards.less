@@ -1,0 +1,43 @@
+.wrapper {
+  .app-card,
+  form {
+    display: block;
+    padding: 30px;
+    @media @sm {
+      padding: 35px;
+    }
+    @media @lg {
+      padding: 40px;
+    }
+    @media @xl {
+      padding: 50px;
+    }
+    @media @2xl {
+      padding: 55px;
+    }
+    @media @4xl {
+      padding: 60px;
+    }
+    &.half {
+      padding: 15px;
+      @media @sm {
+        padding: 17px;
+      }
+      @media @lg {
+        padding: 20px;
+      }
+      @media @xl {
+        padding: 25px;
+      }
+      @media @2xl {
+        padding: 27px;
+      }
+      @media @4xl {
+        padding: 30px;
+      }
+    }
+    &.background {
+      background: @background;
+    }
+  }
+}
