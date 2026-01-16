@@ -1,8 +1,50 @@
 .wrapper {
     header {
+        .header-top {
+            background: @primary-color;
+            padding: 5px 0;
+
+            p {
+                text-align: center;
+                margin: 0;
+                font-size: 14px;
+                font-weight: 600;
+                color: #fff;
+
+                a {
+                    color: #fff;
+                }
+            }
+
+            .close-btn {
+                position: absolute;
+                top: 50%;
+                .transform(translateY(-50%));
+                .transition(opacity 0.3s ease);
+                right: 0;
+                opacity: 0.6;
+
+                &:hover {
+                    opacity: 1;
+                }
+
+                i {
+                    color: #fff;
+                }
+            }
+        }
+
         .header-main {
+            padding: 10px 0 0 0 ;
+            .logo {
+                img {
+                    margin: -6px 0 0 0;
+                }
+            }
+
             .main-nav {
-                margin: 0 0 0 20px;
+                margin: 0 0 0 50px;
+
             }
         }
     }

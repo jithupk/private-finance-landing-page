@@ -12,6 +12,16 @@
   <body>
     <div class="wrapper">
         <header>
+            <div class="header-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 position-relative">
+                            <p>Session 2024 Early-bird registration now <a href="">open</a></p>
+                            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
             <div class="header-main">
                 <div class="container">
                     <div class="row">
@@ -26,9 +36,9 @@
                                 <li><a href="">Insights</a></li>
                             </ul>
                         </div>
-                        <div class="col-md-4">
-                            <a href="" class="btn btn-primary">Login</a>
-                            <a href="" class="btn btn-secondary">Sign Up</a>
+                        <div class="col-md-4 d-flex align-items-center justify-content-end">
+                            <a href="" class="btn btn-secondary me-15">Login</a>
+                            <a href="" class="btn btn-primary">Sign Up</a>
                         </div>
                     </div>
                 </div>
@@ -39,24 +49,29 @@
             <section class="home-banner banner">
                 <div class="container">
                     <div class="row">
-                        <div class="col-md-6">
-                            <h1>Change the way you use your <span>money</span></h1>
-                            <p>From your everyday spending, to planning for your future with savings  and investments, Ascane helps you get more from your money.</p>
-                            <div class="hero__cta">
-                                <a href="" class="btn btn-primary">Get Started Now</a>
+                        <div class="col-md-6 col-content">
+                            <div class="content-top">
+                                <h6 class="sub-header">Try Ascane for free</h6>
+                                <h1>Change the way you use your <span>money</span></h1>
                             </div>
-                            <div class="hero__rating">
-                                <div class="hero__rating-icon">
-                                    <div class="icons">
-                                        <img src="" alt="">
-                                        <img src="" alt="">
-                                        <img src="" alt="">
-                                        <img src="" alt="">
-                                        <img src="" alt="">
+                            <div class="content-bottom">
+                                <p>From your everyday spending, to planning for your future with savings  and investments, Ascane helps you get more from your money.</p>
+                                    <div class="hero-cta d-flex">
+                                    <a href="" class="btn btn-primary">Get Started Now</a>
+                                    <div class="hero-rating">
+                                        <div class="hero-rating-icon">
+                                            <div class="icons">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-stroke"></i>
+                                            </div>
+                                            <span>5.0</span>
+                                        </div>
+                                        <span class="hero-rating-text">from 1,500+ reviews</span>
                                     </div>
-                                    <span>5.0</span>
                                 </div>
-                                 <span class="hero__rating-text">from 1,500+ reviews</span>
                             </div>
                         </div>
                         <div class="col-md-6">
@@ -74,21 +89,23 @@
                                     <img class="icon-glitter" src="images/icons/icon-gliter.svg" alt="">
                                     <img class="icon-glitter i-2" src="images/icons/icon-gliter.svg" alt="">
                                     <img class="img-bg" src="images/bg-light-blue.png" alt="">
-                                    <p>Users Active</p>
+                                    <p class="txt">Users Active</p>
                                     <div class="hero-avatars">
                                         <img src="images/thumb-1.png" alt="">
                                         <img src="images/thumb-2.png" alt="">
                                         <img src="images/thumb-3.png" alt="">
                                         <div class="arrow">
-                                            <i class="fa-solid fa-arrow-down"></i>
+                                            <i class="fa-solid fa-arrow-right"></i>
                                         </div>
                                     </div>
                                  </div>
                                   <div class="hero-card hero-solid">
-                                    <p class="txt txt-tl">$196,000</p>
-                                    <p class="txt txt-br">Saving</p>
-                                    <img class="icon-chart" src="" alt="">
-                                    <img class="icon-arrow-up" src="" alt="">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="txt tl my-0">$196,000</p>
+                                        <i class="fa-solid fa-arrow-up"></i>
+                                    </div>
+                                    <img class="icon-chart" src="images/icons/icon-chart.svg" alt="">
+                                    <p class="txt txt-br my-0">Saving</p>
                                   </div>
                             </div>
                         </div>
@@ -99,12 +116,12 @@
                 <div class="container">
                     <div class="row">
                         <div class="col-12">
-                            <ul class="logo-strip__list">
-                                <li><img src="images/loom.svg" alt="Loom"></li>
-                                <li><img src="images/hubspot.svg" alt="HubSpot"></li>
-                                <li><img src="images/openai.svg" alt="OpenAI"></li>
-                                <li><img src="images/raycast.svg" alt="Raycast"></li>
-                                <li><img src="images/zenefits.svg" alt="Zenefits"></li>
+                            <ul class="logo-strip-list">
+                                <li><img src="images/logos/logoipsum-1.svg" alt="Loom"></li>
+                                <li><img src="images/logos/logoipsum-2.svg" alt="HubSpot"></li>
+                                <li><img src="images/logos/logoipsum-3.svg" alt="OpenAI"></li>
+                                <li><img src="images/logos/logoipsum-4.svg" alt="Raycast"></li>
+                                <li><img src="images/logos/logoipsum-5.svg" alt="Zenefits"></li>
                             </ul>
                         </div>
                     </div>
@@ -302,3 +319,12 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   </body>
 </html>
+
+
+<div class="speech-bubble-wrapper">
+     <div class="speech-card">
+        <p>Current Homes Available</p>
+        <a href="#" class="read-more">Read more</a>
+    </div>
+      <div class="info-icon">i</div>
+</div>

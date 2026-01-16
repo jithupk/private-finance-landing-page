@@ -45,14 +45,14 @@ body .wrapper {
     border: 0px solid @body-color;
     text-decoration: none !important;
     font-size: 100%;
-    padding: 7.5px 0;
-    width: 160px;
+    // padding: 7.5px 0;
+    // width: 160px;
     .transition(0.2s);
     .box-sizing(border-box);
 
     &.sm {
       padding: 3px 0;
-      width: 120px;
+      // width: 120px;
     }
 
     &.btn-secondary {
@@ -83,20 +83,20 @@ body .wrapper {
     }
 
     @media only screen and (min-width: 768px) {
-      padding: 10px 0;
-      width: 200px;
+      // padding: 10px 0;
+      // width: 200px;
 
       &.sm {
-        padding: 5px 0;
-        width: 160px;
+        // padding: 5px 0;
+        // width: 160px;
       }
     }
 
     @media only screen and (min-width: 1200px) {
-      padding: 15px 0;
+      // padding: 15px 0;
 
       &.sm {
-        padding: 7.5px 0;
+        // padding: 7.5px 0;
       }
     }
   }
@@ -107,16 +107,17 @@ body .wrapper {
   .btn {
     display: inline-block;
     vertical-align: middle;
-    padding: 7.5px 15px;
+    padding: 15px 20px;
     font-size: 16px;
     line-height: 1;
     font-weight: 500;
-    // border-radius: @border-radius;
+    border-radius: 30px;
     border: 1px solid transparent;
     cursor: pointer;
     user-select: none;
     text-align: center;
     white-space: nowrap;
+    min-width: 120px;
     .transition(.2s ease);
     .box-sizing(border-box);
 
